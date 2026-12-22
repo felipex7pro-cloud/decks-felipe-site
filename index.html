@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
@@ -10,9 +10,15 @@
   <header class="topbar">
     <div class="topbar-row">
       <h1>Decks Felipe <span>Duel Links</span></h1>
-      <div class="deck-counters-mini">
+      <div class="topbar-right">
+        <button id="themeToggle" class="theme-switch" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+        </button>
+        <div class="deck-counters-mini">
         <span id="miniMainCount">Main: 0/30</span>
         <span id="miniExtraCount">Extra: 0/8</span>
+        </div>
       </div>
     </div>
 
@@ -30,12 +36,14 @@
         <input type="text" id="searchInput" placeholder="Buscar carta pelo nome..." />
         <div class="filter-row">
           <select id="typeFilter">
-            <option value="all">Todos os Tipos</option>
-            <option value="Mago">Mago</option>
-            <option value="Guerreiro">Guerreiro</option>
-            <option value="Dragão">Dragão</option>
-            <option value="Magia">Magia</option>
-            <option value="Armadilha">Armadilha</option>
+            <option value="all">Todas as Categorias</option>
+            <option value="cat:monster">Monstros (Main Deck)</option>
+            <option value="cat:extra">Extra Deck</option>
+            <option value="cat:spell">Magias</option>
+            <option value="cat:trap">Armadilhas</option>
+            <option value="Mago">Subtipo: Mago</option>
+            <option value="Guerreiro">Subtipo: Guerreiro</option>
+            <option value="Dragão">Subtipo: Dragão</option>
           </select>
           <select id="coreFilter">
             <option value="all">Core e Suporte</option>
@@ -194,6 +202,14 @@
           </div>
           <p id="modalDeck" class="deck-label"></p>
           <p id="modalStats" class="stats"></p>
+          <div id="modalQtyBox" class="modal-qty-box">
+            <span>Tenho no jogo:</span>
+            <div class="qty-stepper">
+              <button type="button" id="modalQtyMinus" class="qty-btn" aria-label="Diminuir">−</button>
+              <strong id="modalQtyValue">1</strong>
+              <button type="button" id="modalQtyPlus" class="qty-btn" aria-label="Aumentar">+</button>
+            </div>
+          </div>
           <div class="effect-box">
             <h3>Efeito / Descrição</h3>
             <p id="modalEffect"></p>
