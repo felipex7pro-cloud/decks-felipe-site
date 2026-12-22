@@ -2,12 +2,7 @@
 
 **Portal web estático para consultar cartas, explorar guias de decks e simular mãos iniciais no Yu-Gi-Oh! Duel Links.**
 
-[GitHub Pages](https://www.google.com/search?q=https%3A%2F%2Ffelipex7pro-cloud.github.io%2Fdecks-felipe-site%2F)
-[Cartas Catalogadas](https://www.google.com/search?q=https%3A%2F%2Ffelipex7pro-cloud.github.io%2Fdecks-felipe-site%2F)
-[Banlist](https://www.google.com/search?q=https%3A%2F%2Fwww.duellinksmeta.com%2F)
-[](#%EF%B8%8F-tecnologias-e-fontes-de-dados)
-
-[Acessar o site →](https://www.google.com/search?q=https%3A%2F%2Ffelipex7pro-cloud.github.io%2Fdecks-felipe-site%2F) · [Ver código](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffelipex7pro-cloud%2Fdecks-felipe-site)
+[Acessar o site →](https://felipex7pro-cloud.github.io/decks-felipe-site/?hl=pt-BR) · [Ver código](https://github.com%2Ffelipex7pro-cloud%2Fdecks-felipe-site)
 
 ## ✨ Funcionalidades
 
