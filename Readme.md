@@ -1,5 +1,3 @@
-&lt;div align=&quot;center&quot;&gt;
-
 # 🃏 Decks Felipe — Duel Links Deck Builder
 
 **Portal web estático para consultar cartas, explorar guias de decks e simular mãos iniciais no Yu-Gi-Oh! Duel Links.**
@@ -11,10 +9,6 @@
 
 [Acessar o site →](https://www.google.com/search?q=https%3A%2F%2Ffelipex7pro-cloud.github.io%2Fdecks-felipe-site%2F) · [Ver código](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffelipex7pro-cloud%2Fdecks-felipe-site)
 
-&lt;/div&gt;
-
----
-
 ## ✨ Funcionalidades
 
 - **Catálogo interativo** com todas as **260 entradas** da coleção pessoal (138 monstros e 122 magias/armadilhas), incluindo cópias repetidas.
@@ -23,8 +17,6 @@
 - **Guia de Decks prontos** com listas organizadas para *Mago Negro*, *Olhos Azuis*, *Combo Rápido* e versões *Meta*.
 - **Montador de Deck** com contagem automática, agrupamento de cópias e checagem de limites da banlist do Duel Links.
 - **Simulador de mão inicial** baseado em probabilidade hipergeométrica para testar consistência antes de duelar.
-
----
 
 ## 📊 Resumo do Catálogo
 
@@ -47,7 +39,6 @@
 | 🟡 Limitada (3) | 3 |
 | ⛔ Proibida (0) | 0 |
 
----
 
 ## 🗂️ Estrutura do Projeto
 
@@ -60,7 +51,6 @@ decks-felipe-site/
 └── README.md    # Documentação do repositório
 ```
 
----
 
 ## 🛠️ Tecnologias e Fontes de Dados
 
@@ -69,7 +59,6 @@ decks-felipe-site/
 - **Dados e artes das cartas:** [YGOProDeck API](https://www.google.com/search?q=https%3A%2F%2Fygoprodeck.com%2Fapi-guide%2F) (IDs oficiais de 8 dígitos, imagens, atributos e efeitos).
 - **Banlist do Duel Links:** [Duel Links Meta](https://www.google.com/search?q=https%3A%2F%2Fwww.duellinksmeta.com%2F).
 
----
 
 ## 🚀 Como Atualizar o Catálogo
 
@@ -77,12 +66,7 @@ decks-felipe-site/
 2. Faça o commit das alterações no GitHub.
 3. O **GitHub Pages** republica o site automaticamente em cerca de 1 minuto.
 
----
-
-&lt;div align=&quot;center&quot;&gt;
 
 Feito para organizar e testar decks de **Yu-Gi-Oh! Duel Links** · Projeto pessoal sem fins lucrativos.
 
 *Yu-Gi-Oh! e todos os materiais relacionados são marcas registradas da Konami Digital Entertainment.*
-
-&lt;/div&gt;
