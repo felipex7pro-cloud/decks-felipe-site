@@ -12,28 +12,28 @@
     "effect": "Você pode oferecer este card como Tributo; Invoque por Invocação-Especial 1 monstro \"Olhos Vermelhos\" de Nível 7 ou menos do seu Deck. Se este card estiver no seu Cemitério: você pode escolher 1 monstro \"Olhos Vermelhos\" de Nível 7 ou menos no seu Cemitério; embaralhe-o no Deck e, se isso acontecer, adicione este card à sua mão. Você só pode usar 1 efeito de \"A Pedra Negra das Lendas\" por turno e apenas uma vez por turno."
   },
   {
-    "id": "57827484",
+    "id": "41422426",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Sombra Escavadora",
-    "name_en": "Shadow Delver",
-    "type": "Monstro / Demônio",
-    "stats": "Nível 4 | TREVAS | ATK 1500 / DEF 500",
+    "name_pt": "Ajudante nas Sombras",
+    "name_en": "Supporter in the Shadows",
+    "type": "Monstro / Guerreiro",
+    "stats": "Nível 3 | TERRA | ATK 1000 / DEF 1000",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/57827484.jpg",
-    "effect": "Esta carta é tratada como um Normal Monster enquanto virada para cima no campo ou no Cemitério. Enquanto esta carta estiver virada para cima no campo, você pode a Normal Summon para que ela seja tratada como um Effect Monster com este efeito: ● Selecione 1 monstro DARK de Nível 4 ou menor que esteja virado para cima no seu lado do campo. Durante este turno, o monstro selecionado pode atacar os LPs do seu oponente diretamente. Este efeito somente pode ser usado uma vez por turno."
+    "image": "https://images.ygoprodeck.com/images/cards/41422426.jpg",
+    "effect": "''Um elfo bonitinho que se esconde nas sombras e da apoio espitirual.''"
   },
   {
-    "id": "48092532",
+    "id": "62107612",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Sobrevivente D.D.",
-    "name_en": "D.D. Survivor",
-    "type": "Monstro / Guerreiro",
-    "stats": "Nível 4 | TREVAS | ATK 1800 / DEF 200",
+    "name_pt": "Andarilho Dimensional",
+    "name_en": "Dimension Wanderer",
+    "type": "Monstro / Mago",
+    "stats": "Nível 1 | LUZ | ATK 0 / DEF 0",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/48092532.jpg",
-    "effect": "Se este card no seu Campo com a face para cima for removido de jogo, este card é Invocado, por Invocação-Especial, no Campo do seu dono durante a End Phase."
+    "image": "https://images.ygoprodeck.com/images/cards/62107612.jpg",
+    "effect": "When a monster is banished by the effect of \"Galaxy-Eyes Photon Dragon\": You can send this card from your hand to the Graveyard; inflict 3000 damage to your opponent. You can only use the effect of \"Dimension Wanderer\" once per turn."
   },
   {
     "id": "20060230",
@@ -120,16 +120,16 @@
     "effect": "Uma manipuladora das chamas que é a primeira mulher HERÓI do Elemento. Sua Explosão de Fogo queima os vilões."
   },
   {
-    "id": "28546905",
+    "id": "83764996",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Ilusionista Sem Rosto",
-    "name_en": "Illusionist Faceless Mage",
+    "name_pt": "Cavalheiro Ilusório",
+    "name_en": "The Illusory Gentleman",
     "type": "Monstro / Mago",
-    "stats": "Nível 5 | TREVAS | ATK 1200 / DEF 2200",
+    "stats": "Nível 4 | TREVAS | ATK 1500 / DEF 1600",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/28546905.jpg",
-    "effect": "Manipula os ataques inimigos com o poder da ilusão."
+    "image": "https://images.ygoprodeck.com/images/cards/83764996.jpg",
+    "effect": "Wearing odd fashions, this gentleman is very fickle. He sometimes saves people and at other times commits crimes."
   },
   {
     "id": "77683371",
@@ -147,7 +147,7 @@
     "id": "22026707",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Cortina dos Escuros",
+    "name_pt": "Cortina dos Obscuros",
     "name_en": "Curtain of the Dark Ones",
     "type": "Monstro / Mago",
     "stats": "Nível 2 | TREVAS | ATK 600 / DEF 500",
@@ -190,6 +190,18 @@
     "banlist": "Livre",
     "image": "https://images.ygoprodeck.com/images/cards/75220074.jpg",
     "effect": "Quando este card destruir um monstro do oponente em batalha: você pode Invocar por Invocação-Especial 1 monstro Dragão de VENTO de Nível 5 ou menos da sua mão ou do Deck, exceto \"Dragão Armado, o Dragão Encouraçado\", mas ele não pode atacar diretamente neste turno."
+  },
+  {
+    "id": "89631139",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Dragão Branco de Olhos Azuis",
+    "name_en": "Blue-Eyes White Dragon",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 8 | LUZ | ATK 3000 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/89631139.jpg",
+    "effect": "Este dragão lendário é uma poderosa máquina de destruição. Praticamente invencível, muito poucos enfrentaram esta magnífica criatura e viveram para contar a história."
   },
   {
     "id": "89631139",
@@ -288,16 +300,16 @@
     "effect": "Um dragão malígno que cospe fogo. As suas chamas maléficas corrompem as almas de suas vítimas."
   },
   {
-    "id": "8310162",
+    "id": "2957055",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Dragão Paradoxo Perniciosa",
-    "name_en": "Malefic Paradox Dragon",
-    "type": "Monstro / Sincro / Dragão",
-    "stats": "Nível 10 | TREVAS | ATK 4000 / DEF 4000",
+    "name_pt": "Dragão Maléfico com Cefaloide",
+    "name_en": "Wicked Dragon with the Ersatz Head",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 3 | VENTO | ATK 900 / DEF 900",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/8310162.jpg",
-    "effect": "\"Engrenagem Paralela Perniciosa\" + 1 monstro \"Pernicioso(a)\" não-Regulador Quando esta carta for Invocado por Invocação-Sincro: você pode escolher 1 Monstro Sincro no Cemitério de qualquer duelista; Invocá-lo por Invocação-Especial. Só pode haver 1 monstro \"Pernicioso(a)\" no campo. Se não houver \"Mundo Perniciosa\" com a face para cima no campo, destrua este card."
+    "image": "https://images.ygoprodeck.com/images/cards/2957055.jpg",
+    "effect": "Um dragão com duas cabeças e um par de mandíbulas que podem rasgar um inimigo em pedaços."
   },
   {
     "id": "64271667",
@@ -322,6 +334,18 @@
     "banlist": "Livre",
     "image": "https://images.ygoprodeck.com/images/cards/93969023.jpg",
     "effect": "Você pode escolher 1 monstro \"Olhos Vermelhos\" que você controla; equipe este monstro da sua mão ou do campo ao alvo. Ele ganha 600 de ATK. Se este card for enviado do campo para o Cemitério: você pode adicionar 1 card \"Olhos Vermelhos\" do seu Deck à sua mão."
+  },
+  {
+    "id": "74677422",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Dragão Negro de Olhos Vermelhos",
+    "name_en": "Red-Eyes Black Dragon",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 7 | TREVAS | ATK 2400 / DEF 2000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/74677422.jpg",
+    "effect": "Um dragão feroz com um ataque letal."
   },
   {
     "id": "74677422",
@@ -372,16 +396,16 @@
     "effect": "Um lindo dragão coberto com safiras. Ele não gosta de lutar, mas tem um poder de ataque incrível."
   },
   {
-    "id": "131182",
+    "id": "30875635",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Virador Milagroso",
-    "name_en": "Miracle Flipper",
+    "name_pt": "Ejetor Milagroso",
+    "name_en": "Miracle Ejector",
     "type": "Monstro / Mago",
-    "stats": "Nível 2 | LUZ | ATK 300 / DEF 500",
+    "stats": "Nível 3 | TERRA | ATK 400 / DEF 400",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/131182.jpg",
-    "effect": "Se você controla um \"Miracle Flipper\", você não pode Normal, Flip ou Special Summon esta carta. Seu oponente não pode selecionar outro monstro virado para cima como alvo de um ataque. Se esta carta é destruída em batalha, a Special Summon no lado do campo do seu oponente no fim da Battle Phase. Se esta carta é destruída por um efeito de uma Spell ou Trap Card, destrua 1 monstro que o seu oponente controla."
+    "image": "https://images.ygoprodeck.com/images/cards/30875635.jpg",
+    "effect": "(This card is always treated as an \"Elemental HERO\" card.) If this card is in your hand: You can send 1 \"Neo-Spacian\" monster from your Deck to the GY; Special Summon this card. If this card is Normal or Special Summoned: You can add 1 Spell/Trap that mentions an \"Elemental HERO\" monster's card name from your Deck to your hand. If this card is sent to the GY: You can target 1 card in your opponent's GY; banish it. You can only use each effect of \"Miracle Ejector\" once per turn."
   },
   {
     "id": "26701483",
@@ -492,16 +516,16 @@
     "effect": "Um mago idoso que levanta montanhas com sua flauta."
   },
   {
-    "id": "76305638",
+    "id": "82818645",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "O Espírito de Rocha",
-    "name_en": "The Rock Spirit",
-    "type": "Monstro / Rocha",
-    "stats": "Nível 4 | TERRA | ATK 1700 / DEF 1000",
+    "name_pt": "Espírito de Pedra",
+    "name_en": "Rock Spirit",
+    "type": "Monstro / Mago",
+    "stats": "Nível 5 | TERRA | ATK 1650 / DEF 1900",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/76305638.jpg",
-    "effect": "Esta carta não pode ser Normal Summoned ou Set. Esta carta somente pode ser Special Summoned por remover do jogo 1 monstro EARTH do seu Cemitério. Durante a Battle Phase do seu oponente, esta carta ganha 300 de ATK."
+    "image": "https://images.ygoprodeck.com/images/cards/82818645.jpg",
+    "effect": "''A fairy of boulders that looks like an earthenware statue. It is quite strong in terms of both attack and defense.''"
   },
   {
     "id": "54878729",
@@ -792,16 +816,40 @@
     "effect": "O mago definitivo em termos de ataque e defesa."
   },
   {
-    "id": "342673",
+    "id": "46986414",
     "deck": "A definir",
-    "is_core": false,
-    "name_pt": "Mago Negro da Destruição",
-    "name_en": "Dark Magician the Magician of Black Magic",
+    "is_core": true,
+    "name_pt": "Mago Negro",
+    "name_en": "Dark Magician",
     "type": "Monstro / Mago",
     "stats": "Nível 7 | TREVAS | ATK 2500 / DEF 2100",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/342673.jpg",
-    "effect": "This card's name becomes \"Dark Magician\" while on the field. You can only use each of the following effects of \"Dark Magician the Magician of Black Magic\" once per turn. If \"Shining Sarcophagus\" is on the field: You can Special Summon this card from your hand. If this card is destroyed by card effect and a Level 5 or higher monster is on the field: You can Special Summon this card, then you can Set 1 Spell/Trap from your Deck that mentions \"Dark Magician\"."
+    "image": "https://images.ygoprodeck.com/images/cards/46986414.jpg",
+    "effect": "O mago definitivo em termos de ataque e defesa."
+  },
+  {
+    "id": "46986414",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Mago Negro",
+    "name_en": "Dark Magician",
+    "type": "Monstro / Mago",
+    "stats": "Nível 7 | TREVAS | ATK 2500 / DEF 2100",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/46986414.jpg",
+    "effect": "O mago definitivo em termos de ataque e defesa."
+  },
+  {
+    "id": "59400890",
+    "deck": "A definir",
+    "is_core": false,
+    "name_pt": "Mago Negro da Destruição",
+    "name_en": "Dark Magician of Destruction",
+    "type": "Monstro / Fusão / Mago",
+    "stats": "Nível 8 | TREVAS | ATK 2800 / DEF 2600",
+    "banlist": "Limitada (3)",
+    "image": "https://images.ygoprodeck.com/images/cards/59400890.jpg",
+    "effect": "\"Dark Magician\" + 1 LIGHT or DARK monster Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) during the turn a Spell Card or effect is activated, by banishing 1 Level 6 or higher DARK Spellcaster monster you control as material. You can only Special Summon \"Dark Magician of Destruction\" once per turn this way, no matter which method you use. This card's name becomes \"Dark Magician\" while on the field or in the GY. If this card is Special Summoned: You can add 1 \"Dark Magician\" or 1 card that mentions it from your Deck to your hand."
   },
   {
     "id": "41721210",
@@ -814,6 +862,18 @@
     "banlist": "Livre",
     "image": "https://images.ygoprodeck.com/images/cards/41721210.jpg",
     "effect": "\"Mago Negro\" + 1 monstro Dragão O nome deste card se torna \"Mago Negro\" enquanto ele estiver no campo ou no Cemitério. Seu oponente não pode escolher Magias/Armadilhas que você controla como alvo de efeitos de card e, além disso, elas não podem ser destruídas pelos efeitos de card do seu oponente."
+  },
+  {
+    "id": "342673",
+    "deck": "A definir",
+    "is_core": false,
+    "name_pt": "Mago Negro, o Mago da Magia Negra",
+    "name_en": "Dark Magician the Magician of Black Magic",
+    "type": "Monstro / Mago",
+    "stats": "Nível 7 | TREVAS | ATK 2500 / DEF 2100",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/342673.jpg",
+    "effect": "This card's name becomes \"Dark Magician\" while on the field. You can only use each of the following effects of \"Dark Magician the Magician of Black Magic\" once per turn. If \"Shining Sarcophagus\" is on the field: You can Special Summon this card from your hand. If this card is destroyed by card effect and a Level 5 or higher monster is on the field: You can Special Summon this card, then you can Set 1 Spell/Trap from your Deck that mentions \"Dark Magician\"."
   },
   {
     "id": "84433295",
@@ -1260,6 +1320,18 @@
     "effect": "\"Mago Negro\" + \"Blader Notável\" Deve ser Invocado por Invocação-Fusão. Quando um Card de Magia for ativado (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua-o. Este card deve estar com a face para cima no campo para ativar e resolver este efeito. Ganha 500 de ATK para cada monstro Dragão no campo e no Cemitério."
   },
   {
+    "id": "98502113",
+    "deck": "A definir",
+    "is_core": false,
+    "name_pt": "Paladino Negro",
+    "name_en": "Dark Paladin",
+    "type": "Monstro / Fusão / Mago",
+    "stats": "Nível 8 | TREVAS | ATK 2900 / DEF 2400",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/98502113.jpg",
+    "effect": "\"Mago Negro\" + \"Blader Notável\" Deve ser Invocado por Invocação-Fusão. Quando um Card de Magia for ativado (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua-o. Este card deve estar com a face para cima no campo para ativar e resolver este efeito. Ganha 500 de ATK para cada monstro Dragão no campo e no Cemitério."
+  },
+  {
     "id": "20747792",
     "deck": "A definir",
     "is_core": false,
@@ -1356,16 +1428,16 @@
     "effect": "Um dragão muito pequeno conhecido pelos seus ataques ferozes."
   },
   {
-    "id": "25652259",
+    "id": "49370026",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "O Cavaleiro da Rainha",
-    "name_en": "Queen's Knight",
-    "type": "Monstro / Guerreiro",
-    "stats": "Nível 4 | LUZ | ATK 1500 / DEF 1600",
+    "name_pt": "Guênim",
+    "name_en": "Genin",
+    "type": "Monstro / Mago",
+    "stats": "Nível 3 | LUZ | ATK 600 / DEF 900",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/25652259.jpg",
-    "effect": "Este cavaleiro apanha os seus adversários desprevenidos, dominando-os com ataques precisos, mas graciosos."
+    "image": "https://images.ygoprodeck.com/images/cards/49370026.jpg",
+    "effect": "''Uma criatura que derrota seus inimigos usando o truque de mão.''"
   },
   {
     "id": "38999506",
@@ -1788,16 +1860,16 @@
     "effect": "Uma vez por turno, quando um card ou efeito for ativado (exceto durante a Etapa de Dano): você pode oferecer como Tributo 1 \"Mago Negro\" ou 1 \"Pequena Maga Negra\"; Invoque por Invocação-Especial 1 \"Mago Negro\" ou 1 \"Pequena Maga Negra\" da sua mão ou do Cemitério, com um nome diferente do monstro oferecido como Tributo e, se isso acontecer, negue esse efeito ativado. Se este card com a face para cima for enviado da Zona de Magias & Armadilhas para o Cemitério: você pode destruir 1 card no campo."
   },
   {
-    "id": "40975243",
+    "id": "7889323",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Revolta da Tri-Brigada",
-    "name_en": "Tri-Brigade Revolt",
-    "type": "Armadilha / Normal",
-    "stats": "Carta de Armadilha",
+    "name_pt": "Confronto da Tri-Brigada",
+    "name_en": "Tri-Brigade Showdown",
+    "type": "Magia / Contínua",
+    "stats": "Carta de Magia",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/40975243.jpg",
-    "effect": "Invoque por Invocação-Especial um número dos seus monstros Besta, Besta-Guerreira e/ou Besta Alada que estiverem banidos e/ou no seu Cemitério, mas negue seus efeitos e, depois, imediatamente depois que este efeito resolver, Invoque por Invocação-Link 1 Monstro Link \"Tri-Brigada\" usando apenas esses monstros. Você só pode ativar 1 \"Revolta da Tri-Brigada\" por turno."
+    "image": "https://images.ygoprodeck.com/images/cards/7889323.jpg",
+    "effect": "If a Beast, Beast-Warrior, or Winged Beast monster is Special Summoned to your field (except during the Damage Step): You can target 1 of your banished \"Tri-Brigade\" monsters; add it to your hand. After damage calculation, if your \"Tri-Brigade\" monster battled an opponent's monster: You can return the opponent's monster to the hand. You can only use each effect of \"Tri-Brigade Showdown\" once per turn."
   },
   {
     "id": "93236220",
@@ -2388,16 +2460,16 @@
     "effect": "Ative 1 ou os dois efeitos abaixo (simultaneamente). ●Quando um monstro do oponente declarar um ataque: escolha o monstro atacante; mude o alvo para a Posição de Defesa. ●Escolha 1 monstro com a face para cima que você controla; equipe este card no alvo. Ele ganha 500 de ATK."
   },
   {
-    "id": "40450317",
+    "id": "32270212",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Laços de Irmãos",
-    "name_en": "Ties of the Brethren",
+    "name_pt": "Laços que Unem",
+    "name_en": "Ties That Bind",
     "type": "Magia / Normal",
     "stats": "Carta de Magia",
     "banlist": "Livre",
-    "image": "https://images.ygoprodeck.com/images/cards/40450317.jpg",
-    "effect": "Pague 2000 PV e, depois, escolha 1 monstro de Nível 4 ou menos que você controla; pelo resto deste turno depois que este card resolver, você não pode Invocar monstros por Invocação-Especial e, além disso, Invoque por Invocação-Especial 2 monstros do seu Deck, com o mesmo Tipo, Atributo e Nível que o desse monstro, mas com nomes diferentes que o desse monstro e entre si. Você não pode conduzir sua Fase de Batalha no turno em que ativar este card."
+    "image": "https://images.ygoprodeck.com/images/cards/32270212.jpg",
+    "effect": "If you control \"Shining Sarcophagus\" and a monster that mentions it: Special Summon up to 2 Level 4 or lower monsters with different names that mention \"Shining Sarcophagus\" from your hand and/or Deck, also, for the rest of this turn after this card resolves, you cannot Special Summon from the Extra Deck. You can only activate 1 \"Ties That Bind\" per turn."
   },
   {
     "id": "14087893",
@@ -2895,7 +2967,7 @@
     "id": "37812118",
     "deck": "A definir",
     "is_core": false,
-    "name_pt": "Copo de Ás",
+    "name_pt": "Taça de Ases",
     "name_en": "Cup of Ace",
     "type": "Magia / Normal",
     "stats": "Carta de Magia",
