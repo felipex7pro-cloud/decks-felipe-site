@@ -2674,6 +2674,20 @@
     "effect": "Você pode Invocar este card por Invocação-Tributo ao oferecer como Tributo 1 monstro Invocado por Invocação-Tributo. Se este card for Invocado por Invocação-Tributo: você pode enviar 2 Cards de Magia/Armadilha \"Monarca\" com nomes diferentes da sua mão e/ou Deck para o Cemitério e, se isso acontecer, Invoque por Invocação-Especial 1 monstro com 2400 ou mais de ATK e 1000 de DEF do seu Deck, mas devolva-o para a mão durante a Fase Final. Durante a Fase Principal do seu oponente, se este card estiver na sua mão: você pode banir 1 Card de Magia/Armadilha \"Monarca\" do seu Cemitério; imediatamente depois que este efeito resolver, Invoque este card por Invocação-Tributo (este é um Efeito Rápido)."
   },
   {
+    "id": "78144171",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Armado Negro, o Dragão da Aniquilação",
+    "name_en": "Dark Armed, the Dragon of Annihilation",
+    "type": "Monstro / Xyz / Dragão",
+    "stats": "Rank 7 | TREVAS | ATK 2800 / DEF 1000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/78144171.jpg",
+    "effect": "2+ monstros de Nível 7 Uma vez por turno, se você tiver exatamente 5 monstros de TREVAS no seu Cemitério, você também pode Invocar por Invocação-Xyz \"Armado Negro, o Dragão da Aniquilação\" usando 1 monstro Dragão de TREVAS de Nível 5 ou mais que você controla como matéria. Você pode desassociar 1 matéria deste card e, depois, escolha 1 card que seu oponente controla; destrua-o e, depois, bana 1 card do seu Cemitério e, além disso, este card não pode atacar pelo resto deste turno."
+  },
+  {
     "id": "22110647",
     "deck": "Extra Deck",
     "category": "extra",
@@ -2702,6 +2716,20 @@
     "effect": "1 Regulador + 1+ monstros não-Reguladores Uma vez por turno, você pode: escolher 1 monstro no campo; equipe este card no alvo, OU: desequipe este card e Invoque-o por Invocação-Especial em Posição de Ataque. Enquanto estiver equipado por este efeito, o alvo ganha 1000 de ATK. Se o alvo destruir um monstro em batalha e enviá-lo para o Cemitério: cause dano ao seu oponente igual ao ATK original do monstro destruído."
   },
   {
+    "id": "73452089",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": true,
+    "owned_qty": 1,
+    "name_pt": "Cavalaria Negra",
+    "name_en": "Dark Cavalry",
+    "type": "Monstro / Fusão / Mago",
+    "stats": "Nível 8 | TREVAS | ATK 2800 / DEF 2300",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/73452089.jpg",
+    "effect": "\"Mago Negro\" + 1 monstro Guerreiro Ganha 100 de ATK para cada Magia/Armadilha no campo e nos Cemitérios. Se este card atacar um monstro em Posição de Defesa, cause dano de batalha perfurante. Quando um card ou efeito for ativado que escolha um card no campo como alvo (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua-o."
+  },
+  {
     "id": "38495396",
     "deck": "Extra Deck",
     "category": "extra",
@@ -2728,6 +2756,62 @@
     "banlist": "Limitada (3)",
     "image": "https://images.ygoprodeck.com/images/cards/37818794.jpg",
     "effect": "\"Mago Negro\" + \"Dragão Negro de Olhos Vermelhos\" ou 1 Monstro de Efeito Dragão Não pode ser destruído por efeitos de card. Nenhum duelista pode escolher este card como alvo de efeitos de card. Durante sua Fase Principal: você pode destruir 1 monstro que seu oponente controla e, se isso acontecer, cause dano ao seu oponente igual ao ATK original desse monstro. Você pode usar este efeito um número de vezes por turno até o número de Monstros Normais usados como Matéria de Fusão para este card. Uma vez por turno, quando um card ou efeito for ativado (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua esse card e, se isso acontecer, este card ganha 1000 de ATK."
+  },
+  {
+    "id": "75380687",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Amuleto",
+    "name_en": "Amulet Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 8 | TREVAS | ATK 2900 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/75380687.jpg",
+    "effect": "\"Mago Negro\" + 1 monstro Dragão Deve ser Invocado por Invocação-Fusão com as Matérias de Fusão acima ou com \"O Olho de Timaeus\". Se este card for Invocado por Invocação-Especial: escolha qualquer número de Magias em quaisquer Cemitérios (mín.1); bana os alvos e, se isso acontecer, este card ganha 100 de ATK para cada card banido por este efeito. Se este card for destruído: você pode escolher 1 monstro Mago no seu Cemitério; Invoque o alvo por Invocação-Especial."
+  },
+  {
+    "id": "11901678",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Caveira Negro",
+    "name_en": "Black Skull Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 9 | TREVAS | ATK 3200 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/11901678.jpg",
+    "effect": "\"Caveira Invocada\" + \"Dragão Negro de Olhos Vermelhos\"  (Este card deve ser sempre considerado como um card \"Arquidemônio\".)"
+  },
+  {
+    "id": "90660762",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Negro Meteoro",
+    "name_en": "Meteor Black Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 8 | FOGO | ATK 3500 / DEF 2000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/90660762.jpg",
+    "effect": "\"Dragão Negro de Olhos Vermelhos\" + \"Dragão Meteoro\""
+  },
+  {
+    "id": "21140872",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 4,
+    "name_pt": "Dragão Retalhador de Olhos Vermelhos",
+    "name_en": "Red-Eyes Slash Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 7 | TREVAS | ATK 2800 / DEF 2400",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/21140872.jpg",
+    "effect": "\"Dragão Negro de Olhos Vermelhos\" + 1 monstro Guerreiro Quando um monstro \"Olhos Vermelhos\" declarar um ataque: você pode escolher 1 monstro Guerreiro no seu Cemitério; equipe-o a este card como uma Magia de Equipamento que concede 200 de ATK a este card. Quando um card ou efeito for ativado que escolha como alvo um card que você controla (Efeito Rápido): você pode enviar 1 Card de Equipamento que você controla para o Cemitério; negue a ativação e, se isso acontecer, destrua esse card. Se este card for destruído em batalha ou por um efeito de card: você pode Invocar por Invocação-Especial tantos monstros do seu Cemitério quanto possível que estavam equipados neste card."
   },
   {
     "id": "72444406",
@@ -3133,7 +3217,7 @@
     "image": "https://images.ygoprodeck.com/images/cards/50237654.jpg",
     "effect": "\"Mago Negro\" ou \"Pequena Maga Negra\" + 1 monstro Mago Uma vez por turno, se um Card de Magia/Armadilha ou seus efeitos forem ativados (exceto durante a Etapa de Dano): você pode comprar 1 card e, depois, se era uma Magia/Armadilha, você pode Baixá-la e, se era uma Armadilha ou Magia Rápida, você pode ativá-la neste turno. Se este card for destruído: você pode Invocar por Invocação-Especial tanto 1 \"Mago Negro\" quanto 1 \"Pequena Maga Negra\" da sua mão, do Deck e/ou do Cemitério.",
     "category": "extra",
-    "owned_qty": 1
+    "owned_qty": 2
   },
   {
     "id": "98502113",
