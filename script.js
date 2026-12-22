@@ -2,6 +2,80 @@ let allCards = [];
 let mainDeck = [];
 let extraDeck = [];
 let activeModalCard = null;
+
+const THEME_KEY = "decks_felipe_theme_v1";
+const QTY_STORAGE_KEY = "decks_felipe_qty_v1";
+let ownedQtyOverrides = {};
+
+function loadOwnedQtyOverrides() {
+  try {
+    const raw = localStorage.getItem(QTY_STORAGE_KEY);
+    ownedQtyOverrides = raw ? JSON.parse(raw) : {};
+  } catch (e) {
+    ownedQtyOverrides = {};
+  }
+}
+
+function getOwnedQty(card) {
+  if (!card || !card.id) return 0;
+  if (Object.prototype.hasOwnProperty.call(ownedQtyOverrides, card.id)) {
+    return Math.max(0, parseInt(ownedQtyOverrides[card.id], 10) || 0);
+  }
+  return Math.max(0, parseInt(card.owned_qty, 10) || 1);
+}
+
+function setOwnedQty(card, newQty) {
+  if (!card || !card.id) return;
+  const val = Math.max(0, Math.min(99, parseInt(newQty, 10) || 0));
+  ownedQtyOverrides[card.id] = val;
+  try {
+    localStorage.setItem(QTY_STORAGE_KEY, JSON.stringify(ownedQtyOverrides));
+  } catch (e) {}
+  filterCards();
+  renderGuides();
+  if (activeModalCard && activeModalCard.id === card.id) {
+    document.getElementById("modalQtyValue").textContent = String(val);
+    modalAddBtn.textContent = val > 0 ? "+ Adicionar ao Deck" : "0 cópias marcadas (ajuste acima)";
+    modalAddBtn.disabled = val <= 0;
+  }
+}
+
+function getCategoryMeta(card) {
+  const cat = card.category || (isExtraDeckCard(card) ? "extra" : ((card.type || "").toLowerCase().includes("magia") ? "spell" : ((card.type || "").toLowerCase().includes("armadilha") ? "trap" : "monster")));
+  const map = {
+    monster: { label: "MAIN", cls: "cat-badge-monster" },
+    extra:   { label: "EXTRA", cls: "cat-badge-extra" },
+    spell:   { label: "MAGIA", cls: "cat-badge-spell" },
+    trap:    { label: "ARMADILHA", cls: "cat-badge-trap" },
+  };
+  return { cat, ...(map[cat] || map.monster) };
+}
+
+function applyTheme(theme) {
+  const t = theme === "dark" ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", t);
+  const icon = document.getElementById("themeIcon");
+  if (icon) icon.textContent = t === "dark" ? "🌙" : "☀️";
+  try {
+    localStorage.setItem(THEME_KEY, t);
+  } catch (e) {}
+}
+
+function initTheme() {
+  let saved = "light";
+  try {
+    saved = localStorage.getItem(THEME_KEY) || "light";
+  } catch (e) {}
+  applyTheme(saved);
+  const btn = document.getElementById("themeToggle");
+  if (btn) {
+    btn.addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") || "light";
+      applyTheme(cur === "dark" ? "light" : "dark");
+    });
+  }
+}
+
 let selectedGuideId = "dm-fast-combo";
 
 const STORAGE_KEY = "decks_felipe_saved_v1";
@@ -953,6 +1027,7 @@ async function loadCards() {
   try {
     const res = await fetch("cards.json");
     allCards = await res.json();
+    loadOwnedQtyOverrides();
     loadDeckState();
     renderCatalog(allCards);
     renderDeck();
@@ -1012,11 +1087,14 @@ function buildFallbackCardFromGuide(item) {
 
 function renderCatalog(cards) {
   cardList.innerHTML = "";
-  cardCount.textContent = `${cards.length} carta(s) encontrada(s)`;
+  const totalCopies = cards.reduce((sum, c) => sum + getOwnedQty(c), 0);
+  cardCount.textContent = `${cards.length} carta(s) única(s) • ${totalCopies} cópia(s) no total`;
 
   cards.forEach((card) => {
     const coreLabel = card.is_core ? "CORE" : "Suporte";
     const coreClass = card.is_core ? "core-yes" : "core-no";
+    const catMeta = getCategoryMeta(card);
+    const qty = getOwnedQty(card);
 
     const row = document.createElement("article");
     row.className = "card-row";
@@ -1026,13 +1104,19 @@ function renderCatalog(cards) {
         <h3>${card.name_pt}</h3>
         <p class="card-meta">${card.type} • ${card.stats}</p>
         <div class="badges">
+          <span class="badge ${catMeta.cls}">${catMeta.label}</span>
           <span class="badge ${coreClass}">${coreLabel}</span>
           <span class="badge ban-badge">${card.banlist}</span>
         </div>
         <p class="card-effect-short">${card.effect}</p>
         <div class="card-actions">
-          <button class="btn-primary btn-small btn-add">+ Add ao Deck</button>
-          <button class="btn-secondary btn-small btn-zoom">Zoom</button>
+          <div class="qty-stepper" title="Ajustar quantas cópias você possui">
+            <button type="button" class="qty-btn btn-qty-minus" aria-label="Diminuir cópias">−</button>
+            <span class="qty-val">${qty}x</span>
+            <button type="button" class="qty-btn btn-qty-plus" aria-label="Aumentar cópias">+</button>
+          </div>
+          <button class="btn-primary btn-small btn-add" ${qty <= 0 ? "disabled" : ""}>+ Deck</button>
+          <button class="btn-secondary btn-small btn-zoom">Detalhes</button>
         </div>
       </div>
     `;
@@ -1040,6 +1124,16 @@ function renderCatalog(cards) {
     row.querySelector(".card-thumb").addEventListener("click", () => openModal(card));
     row.querySelector(".btn-zoom").addEventListener("click", () => openModal(card));
     row.querySelector(".btn-add").addEventListener("click", () => addToDeck(card));
+    row.querySelector(".btn-qty-minus").addEventListener("click", (e) => {
+      e.stopPropagation();
+      setOwnedQty(card, getOwnedQty(card) - 1);
+      showToast(`${card.name_pt}: ${getOwnedQty(card)}x`);
+    });
+    row.querySelector(".btn-qty-plus").addEventListener("click", (e) => {
+      e.stopPropagation();
+      setOwnedQty(card, getOwnedQty(card) + 1);
+      showToast(`${card.name_pt}: ${getOwnedQty(card)}x`);
+    });
     cardList.appendChild(row);
   });
 }
@@ -1054,7 +1148,9 @@ function filterCards() {
     const matchName =
       c.name_pt.toLowerCase().includes(query) ||
       c.name_en.toLowerCase().includes(query);
-    const matchType = type === "all" || (c.type || "").includes(type);
+    const matchType =
+      type === "all" ||
+      (type.startsWith("cat:") ? getCategoryMeta(c).cat === type.slice(4) : (c.type || "").includes(type));
     const matchCore = core === "all" || String(c.is_core) === core;
     const matchBan = ban === "all" || c.banlist === ban;
     return matchName && matchType && matchCore && matchBan;
@@ -1216,7 +1312,7 @@ function renderGuides() {
   current.cards.forEach((item) => {
     totalNeeded += item.qty;
     const matches = findCatalogMatches(item);
-    const actualOwned = matches.length;
+    const actualOwned = matches.reduce((sum, c) => sum + getOwnedQty(c), 0);
     const countedOwned = Math.min(actualOwned, item.qty);
     const missingQty = item.qty - countedOwned;
     totalOwned += countedOwned;
@@ -1274,7 +1370,7 @@ document.getElementById("btnLoadGuideToDeck").addEventListener("click", () => {
   let added = 0;
   current.cards.forEach((item) => {
     const matches = findCatalogMatches(item);
-    const toAdd = Math.min(matches.length, item.qty);
+    const toAdd = Math.min(matches.reduce((sum, c) => sum + getOwnedQty(c), 0), item.qty);
     if (toAdd > 0) {
       for (let i = 0; i < toAdd; i++) {
         if (addToDeck(matches[0], true)) added++;
@@ -1375,6 +1471,15 @@ function openModal(card, opts = {}) {
   document.getElementById("modalStats").textContent = card.stats || "";
   document.getElementById("modalEffect").textContent = card.effect || "";
 
+  const modalQtyBox = document.getElementById("modalQtyBox");
+  const modalQtyVal = document.getElementById("modalQtyValue");
+  if (card.id && allCards.some((c) => c.id === card.id)) {
+    modalQtyBox.style.display = "flex";
+    modalQtyVal.textContent = String(getOwnedQty(card));
+  } else {
+    modalQtyBox.style.display = "none";
+  }
+
   // Populate Duel Links obtainment box (Structure Decks, Boxes, Card Trader/Events)
   const dlMeta = (card.name_en && DL_GUIDE_CARD_INFO[card.name_en]) || null;
   const obtain = card.obtain_dl || dlMeta?.obtain_dl || null;
@@ -1442,4 +1547,18 @@ document.getElementById("btnDraw5").addEventListener("click", () => drawTestHand
 closeModal.addEventListener("click", hideModal);
 modalBackdrop.addEventListener("click", hideModal);
 
+document.getElementById("modalQtyMinus").addEventListener("click", () => {
+  if (activeModalCard) {
+    setOwnedQty(activeModalCard, getOwnedQty(activeModalCard) - 1);
+    showToast(`${activeModalCard.name_pt}: ${getOwnedQty(activeModalCard)}x`);
+  }
+});
+document.getElementById("modalQtyPlus").addEventListener("click", () => {
+  if (activeModalCard) {
+    setOwnedQty(activeModalCard, getOwnedQty(activeModalCard) + 1);
+    showToast(`${activeModalCard.name_pt}: ${getOwnedQty(activeModalCard)}x`);
+  }
+});
+
+initTheme();
 loadCards();
