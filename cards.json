@@ -1,5 +1,19 @@
 [
   {
+    "id": "62849088",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "A Espadalma Iris",
+    "name_en": "The Iris Swordsoul",
+    "type": "Monstro / Mago",
+    "stats": "Nível 8 | LUZ | ATK 2500 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/62849088.jpg",
+    "effect": "Durante a Fase Principal, se um monstro cujos efeitos foram negados estiver no campo (Efeito Rápido): você pode Invocar este card por Invocação-Especial da sua mão. Se seu oponente Invocar um ou mais monstros por Invocação-Especial (exceto durante a Etapa de Dano): você pode ativar 1 desses efeitos de acordo com de onde eles foram Invocados por Invocação-Especial; ●Mão: Invoque por Invocação-Especial 1 monstro da sua mão. ●Deck: Compre 2 cards. ●Deck Adicional: Destrua 1 desses monstros Invocados por Invocação-Especial do Deck Adicional. Você só pode usar cada efeito de \"A Espadalma Iris\" uma vez por turno."
+  },
+  {
     "id": "66574418",
     "deck": "A definir",
     "is_core": true,
@@ -252,6 +266,20 @@
     "effect": "Este card ganha 200 de ATK para cada monstro \"HERÓI do Elemento\" que você controla."
   },
   {
+    "id": "30778711",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 2,
+    "name_pt": "Carniçal das Sombras",
+    "name_en": "Shadow Ghoul",
+    "type": "Monstro / Zumbi",
+    "stats": "Nível 5 | TREVAS | ATK 1600 / DEF 1300",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/30778711.jpg",
+    "effect": "Este card ganha 100 de ATK para cada monstro no seu Cemitério."
+  },
+  {
     "id": "32452818",
     "deck": "Catálogo",
     "category": "monster",
@@ -473,7 +501,7 @@
     "image": "https://images.ygoprodeck.com/images/cards/11091375.jpg",
     "effect": "Um lindo dragão coberto com safiras. Ele não gosta de lutar, mas tem um poder de ataque incrível.",
     "category": "monster",
-    "owned_qty": 1
+    "owned_qty": 2
   },
   {
     "id": "33064647",
@@ -784,6 +812,20 @@
     "owned_qty": 1
   },
   {
+    "id": "93490856",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Espadalma Estrategista Longyuan",
+    "name_en": "Swordsoul Strategist Longyuan",
+    "type": "Monstro / Wyrm",
+    "stats": "Nível 6 | FOGO | ATK 1200 / DEF 2300",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/93490856.jpg",
+    "effect": "Você pode descartar 1 outro card \"Espadalma\" ou 1 outro monstro Wyrm; Invoque este card por Invocação-Especial da sua mão e, depois, você pode Invocar por Invocação-Especial 1 \"Ficha de Espadalma\" (Wyrm/Regulador/ÁGUA/Nível 4/ATK 0/DEF 0). Enquanto essa Ficha estiver na Zona de Monstros, o duelista que a Invocou não pode Invocar monstros do Deck Adicional por Invocação-Especial, exceto Monstros Sincro. Se este card for enviado para o Cemitério como Matéria Sincro: você pode causar 1200 de dano ao seu oponente. Você só pode usar cada efeito de \"Espadalma Estrategista Longyuan\" uma vez por turno."
+  },
+  {
     "id": "90810762",
     "deck": "Catálogo",
     "category": "monster",
@@ -854,6 +896,20 @@
     "owned_qty": 1
   },
   {
+    "id": "97036149",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Espírito Tenyi - Nahata",
+    "name_en": "Tenyi Spirit - Nahata",
+    "type": "Monstro / Wyrm",
+    "stats": "Nível 4 | VENTO | ATK 800 / DEF 1000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/97036149.jpg",
+    "effect": "Se você não controlar nenhum Monstro de Efeito: você pode Invocar este card por Invocação-Especial da sua mão. Quando um ataque for declarado envolvendo um Monstro seu que não seja de Efeito com a face para cima e um monstro com a face para cima do oponente: você pode banir este card da sua mão ou do Cemitério; esse monstro do oponente perde 1500 de ATK até o final deste turno. Você só pode usar cada efeito de \"Espírito Tenyi - Nahata\" uma vez por turno."
+  },
+  {
     "id": "79850798",
     "deck": "Catálogo",
     "category": "monster",
@@ -880,6 +936,20 @@
     "effect": "You can activate 1 of these effects based on the Attributes in your GY; ● LIGHT: Send 1 \"Blue-Eyes White Dragon\" or 1 card that mentions it from your Deck to the GY, except \"Chronicle Sorceress\". ● DARK: Send 1 \"Dark Magician\" or 1 card that mentions it from your Deck to the GY, except \"Chronicle Sorceress\". You can only use this effect of \"Chronicle Sorceress\" once per turn.",
     "category": "monster",
     "owned_qty": 1
+  },
+  {
+    "id": "11024707",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 2,
+    "name_pt": "Felino Virador",
+    "name_en": "Flipping Feline",
+    "type": "Monstro / Besta",
+    "stats": "Nível 2 | TERRA | ATK 200 / DEF 200",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/11024707.jpg",
+    "effect": "If this card is sent from the hand or Deck to the GY: You can Special Summon it in face-down Defense Position. After this card was flipped face-up, if a monster(s) is sent from the hand and/or Deck to your GY, while this card is in the Monster Zone: You can target 1 of them; Special Summon it in face-down Defense Position. You can only use each effect of \"Flipping Feline\" once per turn."
   },
   {
     "id": "50866755",
@@ -2156,6 +2226,34 @@
     "effect": "Durante cada uma das suas Standby Phases, ganhe 800 LPs."
   },
   {
+    "id": "66815913",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Shinobird Grua",
+    "name_en": "Shinobird Crane",
+    "type": "Monstro / Besta Alada",
+    "stats": "Nível 4 | VENTO | ATK 1500 / DEF 1500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/66815913.jpg",
+    "effect": "Não pode ser Invocado por Invocação-Especial. Uma vez por turno, se outro monstro Espírito for Invocado por Invocação-Normal ou Especial enquanto este monstro estiver no campo: você pode comprar 1 card. Uma vez por turno, durante a Fase Final, se este card foi Invocado por Invocação-Normal ou virado com a face para cima neste turno: devolva-o para a mão."
+  },
+  {
+    "id": "92200612",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Shinobird Pombo",
+    "name_en": "Shinobird Pigeon",
+    "type": "Monstro / Besta Alada",
+    "stats": "Nível 4 | VENTO | ATK 1000 / DEF 1800",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/92200612.jpg",
+    "effect": "Não pode ser Invocado por Invocação-Especial. Uma vez por turno: você pode escolher 1 outro monstro Espírito no campo; devolva-o para a mão. Uma vez por turno, durante a Fase Final, se este card foi Invocado por Invocação-Normal ou virado com a face para cima neste turno: devolva-o para a mão."
+  },
+  {
     "id": "20932152",
     "deck": "Catálogo",
     "category": "monster",
@@ -2380,6 +2478,20 @@
     "owned_qty": 1
   },
   {
+    "id": "49109013",
+    "deck": "Catálogo",
+    "category": "monster",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Ulka da Destrela",
+    "name_en": "Doomstar Ulka",
+    "type": "Monstro / Besta",
+    "stats": "Nível 4 | VENTO | ATK 1500 / DEF 400",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/49109013.jpg",
+    "effect": "When exactly 1 monster you control (and no other monsters) leaves the field by an opponent's card effect (except during the Damage Step): You can banish this card from your hand or GY; if that monster is in the GY or banished face-up, Special Summon it, otherwise, Special Summon this banished card. If this card is Special Summoned: You can make this card gain 1500 ATK until the end of the next turn. You can only use each effect of \"Doomstar Ulka\" once per turn."
+  },
+  {
     "id": "29692206",
     "deck": "Catálogo",
     "category": "monster",
@@ -2562,6 +2674,20 @@
     "effect": "Você pode Invocar este card por Invocação-Tributo ao oferecer como Tributo 1 monstro Invocado por Invocação-Tributo. Se este card for Invocado por Invocação-Tributo: você pode enviar 2 Cards de Magia/Armadilha \"Monarca\" com nomes diferentes da sua mão e/ou Deck para o Cemitério e, se isso acontecer, Invoque por Invocação-Especial 1 monstro com 2400 ou mais de ATK e 1000 de DEF do seu Deck, mas devolva-o para a mão durante a Fase Final. Durante a Fase Principal do seu oponente, se este card estiver na sua mão: você pode banir 1 Card de Magia/Armadilha \"Monarca\" do seu Cemitério; imediatamente depois que este efeito resolver, Invoque este card por Invocação-Tributo (este é um Efeito Rápido)."
   },
   {
+    "id": "78144171",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Armado Negro, o Dragão da Aniquilação",
+    "name_en": "Dark Armed, the Dragon of Annihilation",
+    "type": "Monstro / Xyz / Dragão",
+    "stats": "Rank 7 | TREVAS | ATK 2800 / DEF 1000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/78144171.jpg",
+    "effect": "2+ monstros de Nível 7 Uma vez por turno, se você tiver exatamente 5 monstros de TREVAS no seu Cemitério, você também pode Invocar por Invocação-Xyz \"Armado Negro, o Dragão da Aniquilação\" usando 1 monstro Dragão de TREVAS de Nível 5 ou mais que você controla como matéria. Você pode desassociar 1 matéria deste card e, depois, escolha 1 card que seu oponente controla; destrua-o e, depois, bana 1 card do seu Cemitério e, além disso, este card não pode atacar pelo resto deste turno."
+  },
+  {
     "id": "22110647",
     "deck": "Extra Deck",
     "category": "extra",
@@ -2588,6 +2714,20 @@
     "banlist": "Livre",
     "image": "https://images.ygoprodeck.com/images/cards/29071332.jpg",
     "effect": "1 Regulador + 1+ monstros não-Reguladores Uma vez por turno, você pode: escolher 1 monstro no campo; equipe este card no alvo, OU: desequipe este card e Invoque-o por Invocação-Especial em Posição de Ataque. Enquanto estiver equipado por este efeito, o alvo ganha 1000 de ATK. Se o alvo destruir um monstro em batalha e enviá-lo para o Cemitério: cause dano ao seu oponente igual ao ATK original do monstro destruído."
+  },
+  {
+    "id": "73452089",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": true,
+    "owned_qty": 1,
+    "name_pt": "Cavalaria Negra",
+    "name_en": "Dark Cavalry",
+    "type": "Monstro / Fusão / Mago",
+    "stats": "Nível 8 | TREVAS | ATK 2800 / DEF 2300",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/73452089.jpg",
+    "effect": "\"Mago Negro\" + 1 monstro Guerreiro Ganha 100 de ATK para cada Magia/Armadilha no campo e nos Cemitérios. Se este card atacar um monstro em Posição de Defesa, cause dano de batalha perfurante. Quando um card ou efeito for ativado que escolha um card no campo como alvo (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua-o."
   },
   {
     "id": "38495396",
@@ -2618,6 +2758,62 @@
     "effect": "\"Mago Negro\" + \"Dragão Negro de Olhos Vermelhos\" ou 1 Monstro de Efeito Dragão Não pode ser destruído por efeitos de card. Nenhum duelista pode escolher este card como alvo de efeitos de card. Durante sua Fase Principal: você pode destruir 1 monstro que seu oponente controla e, se isso acontecer, cause dano ao seu oponente igual ao ATK original desse monstro. Você pode usar este efeito um número de vezes por turno até o número de Monstros Normais usados como Matéria de Fusão para este card. Uma vez por turno, quando um card ou efeito for ativado (Efeito Rápido): você pode descartar 1 card; negue a ativação e, se isso acontecer, destrua esse card e, se isso acontecer, este card ganha 1000 de ATK."
   },
   {
+    "id": "75380687",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Amuleto",
+    "name_en": "Amulet Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 8 | TREVAS | ATK 2900 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/75380687.jpg",
+    "effect": "\"Mago Negro\" + 1 monstro Dragão Deve ser Invocado por Invocação-Fusão com as Matérias de Fusão acima ou com \"O Olho de Timaeus\". Se este card for Invocado por Invocação-Especial: escolha qualquer número de Magias em quaisquer Cemitérios (mín.1); bana os alvos e, se isso acontecer, este card ganha 100 de ATK para cada card banido por este efeito. Se este card for destruído: você pode escolher 1 monstro Mago no seu Cemitério; Invoque o alvo por Invocação-Especial."
+  },
+  {
+    "id": "11901678",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Caveira Negro",
+    "name_en": "Black Skull Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 9 | TREVAS | ATK 3200 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/11901678.jpg",
+    "effect": "\"Caveira Invocada\" + \"Dragão Negro de Olhos Vermelhos\"  (Este card deve ser sempre considerado como um card \"Arquidemônio\".)"
+  },
+  {
+    "id": "90660762",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Dragão Negro Meteoro",
+    "name_en": "Meteor Black Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 8 | FOGO | ATK 3500 / DEF 2000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/90660762.jpg",
+    "effect": "\"Dragão Negro de Olhos Vermelhos\" + \"Dragão Meteoro\""
+  },
+  {
+    "id": "21140872",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 4,
+    "name_pt": "Dragão Retalhador de Olhos Vermelhos",
+    "name_en": "Red-Eyes Slash Dragon",
+    "type": "Monstro / Fusão / Dragão",
+    "stats": "Nível 7 | TREVAS | ATK 2800 / DEF 2400",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/21140872.jpg",
+    "effect": "\"Dragão Negro de Olhos Vermelhos\" + 1 monstro Guerreiro Quando um monstro \"Olhos Vermelhos\" declarar um ataque: você pode escolher 1 monstro Guerreiro no seu Cemitério; equipe-o a este card como uma Magia de Equipamento que concede 200 de ATK a este card. Quando um card ou efeito for ativado que escolha como alvo um card que você controla (Efeito Rápido): você pode enviar 1 Card de Equipamento que você controla para o Cemitério; negue a ativação e, se isso acontecer, destrua esse card. Se este card for destruído em batalha ou por um efeito de card: você pode Invocar por Invocação-Especial tantos monstros do seu Cemitério quanto possível que estavam equipados neste card."
+  },
+  {
     "id": "72444406",
     "deck": "Extra Deck",
     "category": "extra",
@@ -2630,6 +2826,20 @@
     "banlist": "Livre",
     "image": "https://images.ygoprodeck.com/images/cards/72444406.jpg",
     "effect": "1 Tuner + 1+ non-Tuner monsters If this card is Synchro Summoned, or sent to the GY: You can target 1 monster in your GY, or 1 face-up monster your opponent controls; discard 1 card, and if you do, place that monster in its owner's Spell & Trap Zone as a face-up Continuous Trap. During either player's turn, if this card is a Continuous Trap: You can Special Summon 1 face-up Monster Card from your Spell & Trap Zone. You can only use each effect of \"Enigmaster Packbit\" once per turn."
+  },
+  {
+    "id": "69248256",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Espadalma Grão-Mestre - Chixiao",
+    "name_en": "Swordsoul Grandmaster - Chixiao",
+    "type": "Monstro / Sincro / Wyrm",
+    "stats": "Nível 8 | LUZ | ATK 2800 / DEF 1000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/69248256.jpg",
+    "effect": "1 Regulador + 1+ monstros Wyrm não-Reguladores Se este card for Invocado por Invocação-Sincro: você pode adicionar à sua mão ou banir 1 card \"Espadalma\" do seu Deck. (Efeito Rápido): você pode banir 1 card \"Espadalma\" ou 1 monstro Wyrm da sua mão ou do Cemitério e, depois, escolha 1 outro Monstro de Efeito no campo; negue seus efeitos até o final deste turno. Você só pode usar 1 efeito de \"Espadalma Grão-mestre - Chixiao\" por turno e apenas uma vez por turno."
   },
   {
     "id": "58147549",
@@ -3007,7 +3217,7 @@
     "image": "https://images.ygoprodeck.com/images/cards/50237654.jpg",
     "effect": "\"Mago Negro\" ou \"Pequena Maga Negra\" + 1 monstro Mago Uma vez por turno, se um Card de Magia/Armadilha ou seus efeitos forem ativados (exceto durante a Etapa de Dano): você pode comprar 1 card e, depois, se era uma Magia/Armadilha, você pode Baixá-la e, se era uma Armadilha ou Magia Rápida, você pode ativá-la neste turno. Se este card for destruído: você pode Invocar por Invocação-Especial tanto 1 \"Mago Negro\" quanto 1 \"Pequena Maga Negra\" da sua mão, do Deck e/ou do Cemitério.",
     "category": "extra",
-    "owned_qty": 1
+    "owned_qty": 2
   },
   {
     "id": "98502113",
@@ -3078,6 +3288,20 @@
     "effect": "2 monstros de Nível 4 Uma vez por turno: você pode desassociar 1 matéria deste card e, depois, escolha 1 monstro \"Gagaga\" que você controla; ele pode realizar um segundo ataque durante cada Fase de Batalha neste turno. Quando outro monstro que você controla for escolhido como alvo de um ataque enquanto este card estiver em Posição de Ataque: você pode colocar este card com a face para cima em Posição de Defesa e, se isso acontecer, mude o alvo do ataque para este card e realize o cálculo de dano.",
     "category": "extra",
     "owned_qty": 1
+  },
+  {
+    "id": "21175632",
+    "deck": "Extra Deck",
+    "category": "extra",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Santa Joana",
+    "name_en": "St. Joan",
+    "type": "Monstro / Fusão / Fada",
+    "stats": "Nível 7 | LUZ | ATK 2800 / DEF 2000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/21175632.jpg",
+    "effect": "\"The Forgiving Maiden\" + \"Darklord Marie\""
   },
   {
     "id": "10920352",
@@ -3206,6 +3430,20 @@
     "owned_qty": 1
   },
   {
+    "id": "7142724",
+    "deck": "Catálogo",
+    "category": "spell",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Berço Enion, Cenote de Gelojade",
+    "name_en": "Icejade Cenote Enion Cradle",
+    "type": "Magia / Campo",
+    "stats": "Carta de Magia",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/7142724.jpg",
+    "effect": "Quando este card for ativado: você pode adicionar à sua mão 1 dos seus monstros \"Gelojade\" que estiverem banidos ou no seu Cemitério. Uma vez por turno, se um ou mais monstros forem Invocados por Invocação-Normal ou Especial (exceto durante a Etapa de Dano): você pode escolher 1 monstro de ÁGUA que você controla; até o final deste turno, esse monstro, assim como quaisquer monstros com a face para cima que seu oponente controla atualmente, perdem ATK igual ao ATK original do monstro alvo. Você só pode ativar 1 \"Berço Enion, Cenote de Gelojade\" por turno."
+  },
+  {
     "id": "25880422",
     "deck": "A definir",
     "is_core": false,
@@ -3246,6 +3484,20 @@
     "effect": "Escolha 2 monstros de VENTO no seu Cemitério e 1 card no campo; embaralhe esses 2 primeiros alvos no seu Deck e, se isso acontecer, devolva o outro para a mão.",
     "category": "spell",
     "owned_qty": 1
+  },
+  {
+    "id": "31467372",
+    "deck": "Catálogo",
+    "category": "spell",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Canhão Eterno do Submundo",
+    "name_en": "Everliving Underworld Cannon",
+    "type": "Magia / Contínua",
+    "stats": "Carta de Magia",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/31467372.jpg",
+    "effect": "Uma vez por turno, quando um monstro do Tipo Zumbi for Invocado por Invocação-Especial no seu lado do campo: cause 800 de dano ao seu oponente."
   },
   {
     "id": "87819421",
@@ -3416,6 +3668,20 @@
     "owned_qty": 1
   },
   {
+    "id": "34536828",
+    "deck": "Catálogo",
+    "category": "spell",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Discípulo Marcado",
+    "name_en": "Branded Disciple",
+    "type": "Magia / Contínua",
+    "stats": "Carta de Magia",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/34536828.jpg",
+    "effect": "Quando um efeito de monstro ativado pelo seu oponente resolver, se esse monstro do oponente tiver 0 de ATK ou DEF e você controlar um Monstro de Fusão Demônio de Nível 8 ou mais, você pode negar esse efeito ativado. No final da Etapa de Dano, se monstros com 0 de ATK batalharam um com o outro: você pode destruir o monstro do seu oponente que estiver batalhando. Você só pode usar cada efeito de \"Discípulo Marcado\" uma vez por turno."
+  },
+  {
     "id": "19394153",
     "deck": "A definir",
     "is_core": false,
@@ -3470,6 +3736,20 @@
     "effect": "If there is a face-up \"HERO\" monster on the field: Special Summon 2 Level 4 or lower \"Elemental HERO\" monsters from your hand.",
     "category": "spell",
     "owned_qty": 1
+  },
+  {
+    "id": "56465981",
+    "deck": "Catálogo",
+    "category": "spell",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Emergência Espadalma",
+    "name_en": "Swordsoul Emergence",
+    "type": "Magia / Normal",
+    "stats": "Carta de Magia",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/56465981.jpg",
+    "effect": "Adicione 1 monstro \"Espadalma\" do seu Deck à sua mão ou, se você controlar um Monstro Sincro, em vez disso, você pode adicionar 1 monstro Wyrm. Se este card for banido: você pode escolher 1 monstro \"Espadalma\", ou monstro Wyrm, que você controla; aumente ou diminua o Nível dele em 1 até o final deste turno. Você só pode usar cada efeito de \"Emergência Espadalma\" uma vez por turno."
   },
   {
     "id": "80170678",
@@ -4634,6 +4914,20 @@
     "owned_qty": 1
   },
   {
+    "id": "67007102",
+    "deck": "Catálogo",
+    "category": "trap",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Guardião da Terra Dourada",
+    "name_en": "Guardian of the Golden Land",
+    "type": "Armadilha / Contínua",
+    "stats": "Carta de Armadilha",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/67007102.jpg",
+    "effect": "Invoque este card por Invocação-Especial como um Monstro Normal (Zumbi/LUZ/Nível 8/ATK 800/DEF 2500) (este card ainda é considerado uma Armadilha) e, depois, se você controlar \"Eldlich, o Senhor Dourado\", você pode fazer com que o ATK de 1 monstro com a face para cima no campo se torne 0. Durante a Fase Final: você pode banir este card do seu Cemitério; Baixe 1 Magia/Armadilha \"Eldlixir\" diretamente do seu Deck. Você só pode usar 1 efeito de \"Guardião da Terra Dourada\" por turno e apenas uma vez por turno."
+  },
+  {
     "id": "54178050",
     "deck": "A definir",
     "is_core": false,
@@ -4662,6 +4956,20 @@
     "owned_qty": 1
   },
   {
+    "id": "62089826",
+    "deck": "Catálogo",
+    "category": "trap",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Luz Verdadeira",
+    "name_en": "True Light",
+    "type": "Armadilha / Contínua",
+    "stats": "Carta de Armadilha",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/62089826.jpg",
+    "effect": "Seu oponente não pode escolher \"Dragão Branco de Olhos Azuis\" na sua Zona de Monstros como alvo de efeitos de card. Se este card com a face para cima for enviado da Zona de Magias & Armadilhas para o Cemitério: destrua todos os monstros que você controla. Você só pode usar o seguinte efeito de \"Luz Verdadeira\" uma vez por turno. Você pode ativar 1 desses efeitos; ●Invoque por Invocação-Especial 1 \"Dragão Branco de Olhos Azuis\" da sua mão ou do Cemitério. ●Baixe 1 Magia/Armadilha diretamente do seu Deck, que liste especificamente \"Dragão Branco de Olhos Azuis\" em seu texto, com um nome diferente que o dos cards que você controla e no seu Cemitério."
+  },
+  {
     "id": "68540059",
     "deck": "A definir",
     "is_core": false,
@@ -4688,6 +4996,20 @@
     "effect": "Invoque por Invocação-Especial 1 \"Mago Negro\" da sua mão e, depois, Invoque por Invocação-Especial 1 monstro Mago de TREVAS de Nível 7 ou menos do seu Deck. Se você controlar \"Mago Negro\", exceto no turno em que este card foi enviado para o Cemitério: você pode banir este card do seu Cemitério e, depois, escolha 1 Magia/Armadilha com a face para cima que seu oponente controla; negue seus efeitos até o final deste turno.",
     "category": "trap",
     "owned_qty": 1
+  },
+  {
+    "id": "2971446",
+    "deck": "Catálogo",
+    "category": "trap",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Papo de Vendedor",
+    "name_en": "Sales Pitch",
+    "type": "Armadilha / Normal",
+    "stats": "Carta de Armadilha",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/2971446.jpg",
+    "effect": "Se seu oponente adicionar um ou mais cards do Deck à mão dele, exceto ao comprá-los, devido a um efeito de card dele: revele 1 card do seu Deck e adicione-o à sua mão, mas você não pode ativar cards, ou os efeitos de cards, com esse nome pelo resto deste turno. Você só pode ativar 1 \"Papo de Vendedor\" por turno."
   },
   {
     "id": "57135971",
@@ -4772,6 +5094,20 @@
     "effect": "Quando um monstro que você controla for destruído em batalha e enviado para o Cemitério: Invoque por Invocação-Especial 1 monstro \"HERÓI do Elemento\" de Nível 4 ou menos da sua mão ou do Deck.",
     "category": "trap",
     "owned_qty": 1
+  },
+  {
+    "id": "25415161",
+    "deck": "Catálogo",
+    "category": "trap",
+    "is_core": false,
+    "owned_qty": 1,
+    "name_pt": "Springans Interlúdio",
+    "name_en": "Springans Interluder",
+    "type": "Armadilha / Contínua",
+    "stats": "Carta de Armadilha",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/25415161.jpg",
+    "effect": "Quando seu oponente ativar um card ou efeito: você pode devolver 1 Monstro Xyz \"Springans\" que você controla para o Deck Adicional e, depois, aplique 1 desses efeitos. ●Negue o efeito ativado. ●Invoque por Invocação-Especial 1 monstro de Nível 8 do seu Cemitério. Se um Monstro Xyz com a face para cima que você controla deixar o campo devido a um efeito de card: você pode fazer com que todos os monstros que seu oponente controla atualmente percam 1000 de ATK até o final deste turno (mesmo que este card deixe o campo). Você só pode usar cada efeito de \"Springans Interludior\" uma vez por turno."
   },
   {
     "id": "21597117",
