@@ -1171,3 +1171,240 @@ html[data-theme="light"] .switch-thumb {
 html[data-theme="dark"] .switch-thumb {
   background: #f1f5f9;
 }
+
+/* === Strict Layout, Alignment & Zero Horizontal Overflow (Mobile-First) === */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.topbar {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.65rem 0.75rem 0;
+  overflow: hidden;
+}
+
+.topbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  max-width: 1100px;
+  margin: 0 auto 0.55rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.topbar h1 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.topbar h1 span {
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 0 0 auto;
+  max-width: 100%;
+}
+
+.deck-counters-mini {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.deck-counters-mini span {
+  padding: 0.24rem 0.45rem;
+  border-radius: 6px;
+}
+
+.tab-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.tab-btn {
+  min-width: 0;
+  padding: 0.55rem 0.25rem;
+  font-size: 0.76rem;
+  line-height: 1.15;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.85rem 0.75rem 2rem;
+  overflow-x: hidden;
+}
+
+.tab-panel,
+.controls,
+.filter-row,
+.card-list,
+.card-row,
+.card-summary,
+.guide-selector-card,
+.guide-top,
+.guide-pills,
+.guide-columns,
+.deck-section,
+.guide-checklist,
+.guide-item,
+.calc-card,
+.builder-header,
+.modal-content,
+.modal-body,
+.modal-info {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.card-row {
+  overflow: hidden;
+}
+
+.card-summary h3,
+.card-meta,
+.card-effect-short,
+.guide-item strong,
+.guide-item small,
+.guide-hint,
+.obtain-row,
+.obtain-list li,
+.obtain-tip {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  max-width: 100%;
+}
+
+.guide-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.guide-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.guide-pill {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.25;
+}
+
+.guide-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.builder-header,
+.hand-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.builder-header input {
+  flex: 1 1 180px;
+  min-width: 0;
+  width: 100%;
+}
+
+.modal-content {
+  width: calc(100% - 1.5rem);
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 480px) {
+  .topbar h1 {
+    font-size: 0.98rem;
+  }
+  .topbar-row {
+    gap: 0.35rem;
+  }
+  .deck-counters-mini {
+    font-size: 0.68rem;
+  }
+  .tab-btn {
+    font-size: 0.72rem;
+    padding: 0.5rem 0.15rem;
+  }
+  .card-row {
+    gap: 0.6rem;
+    padding: 0.65rem;
+  }
+  .card-thumb {
+    width: 68px !important;
+    min-width: 68px !important;
+  }
+  .guide-summary-grid {
+    gap: 0.35rem;
+  }
+  .guide-kpi strong {
+    font-size: 1rem;
+  }
+  .guide-kpi span {
+    font-size: 0.7rem;
+  }
+  .stats-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .topbar-row {
+    justify-content: space-between;
+  }
+  .topbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .tab-btn {
+    font-size: 0.68rem;
+  }
+}
