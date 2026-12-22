@@ -117,7 +117,9 @@
         <div class="progress-track">
           <div id="guideProgressBar" class="progress-fill" style="width: 0%"></div>
         </div>
+        <div id="guideSkillBanner" class="guide-skill-banner hidden"></div>
         <p id="guideStrategyNote" class="guide-note"></p>
+        <p id="guideComboNote" class="guide-combo-note hidden"></p>
       </div>
 
       <div class="guide-columns">
@@ -195,6 +197,13 @@
           <div class="effect-box">
             <h3>Efeito / Descrição</h3>
             <p id="modalEffect"></p>
+          </div>
+          <div id="modalObtainBox" class="obtain-box hidden">
+            <div class="obtain-header">
+              <h3>Como conseguir no Duel Links</h3>
+              <span id="modalRarity" class="badge rarity-badge"></span>
+            </div>
+            <div id="modalObtainContent"></div>
           </div>
           <button id="modalAddBtn" class="btn-primary full-width">+ Adicionar ao Deck</button>
         </div>
