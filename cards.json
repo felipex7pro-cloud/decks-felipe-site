@@ -1,0 +1,50 @@
+[
+  {
+    "id": "46986414",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Mago Negro",
+    "name_en": "Dark Magician",
+    "type": "Monstro / Mago",
+    "stats": "Nível 7 | TREVAS | ATK 2500 / DEF 2100",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/46986414.jpg",
+    "effect": "O mago definitivo em termos de ataque e defesa."
+  },
+  {
+    "id": "89631139",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Dragão Branco de Olhos Azuis",
+    "name_en": "Blue-Eyes White Dragon",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 8 | LUZ | ATK 3000 / DEF 2500",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/89631139.jpg",
+    "effect": "Este dragão lendário é uma poderosa máquina de destruição. Praticamente invencível, muito poucos enfrentaram esta magnífica criatura e viveram para contar a história."
+  },
+  {
+    "id": "74677422",
+    "deck": "A definir",
+    "is_core": true,
+    "name_pt": "Dragão Negro de Olhos Vermelhos",
+    "name_en": "Red-Eyes Black Dragon",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 7 | TREVAS | ATK 2400 / DEF 2000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/74677422.jpg",
+    "effect": "Um dragão feroz com um ataque mortal."
+  },
+  {
+    "id": "87151205",
+    "deck": "A definir",
+    "is_core": false,
+    "name_pt": "Wattaildragão",
+    "name_en": "Wattaildragon",
+    "type": "Monstro / Dragão",
+    "stats": "Nível 6 | LUZ | ATK 2500 / DEF 1000",
+    "banlist": "Livre",
+    "image": "https://images.ygoprodeck.com/images/cards/87151205.jpg",
+    "effect": "Capaz de sobrevoar uma dimensão paralela, esta criatura é um dragão elétrico que desafia qualquer explicação."
+  }
+]

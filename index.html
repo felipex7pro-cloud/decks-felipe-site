@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Decks Felipe — Duel Links Deck Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <h1>Decks Felipe <span>Duel Links</span></h1>
+      <div class="deck-counters-mini">
+        <span id="miniMainCount">Main: 0/30</span>
+        <span id="miniExtraCount">Extra: 0/8</span>
+      </div>
+    </div>
+
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="catalog">Catálogo</button>
+      <button class="tab-btn" data-tab="builder">Meu Deck (<span id="tabDeckCount">0</span>)</button>
+      <button class="tab-btn" data-tab="guides">Guia de Decks</button>
+      <button class="tab-btn" data-tab="calc">Calculadora</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="tab-catalog" class="tab-panel active">
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Buscar carta pelo nome..." />
+        <div class="filter-row">
+          <select id="typeFilter">
+            <option value="all">Todos os Tipos</option>
+            <option value="Mago">Mago</option>
+            <option value="Guerreiro">Guerreiro</option>
+            <option value="Dragão">Dragão</option>
+            <option value="Magia">Magia</option>
+            <option value="Armadilha">Armadilha</option>
+          </select>
+          <select id="coreFilter">
+            <option value="all">Core e Suporte</option>
+            <option value="true">Apenas Core</option>
+            <option value="false">Apenas Suporte</option>
+          </select>
+          <select id="banFilter">
+            <option value="all">Banlist (Todas)</option>
+            <option value="Livre">Livre</option>
+            <option value="Limitada (1)">Limitada (1)</option>
+            <option value="Semi-Limitada (2)">Semi-Limitada (2)</option>
+            <option value="Limitada (3)">Limitada (3)</option>
+            <option value="Proibida (0)">Proibida (0)</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="cardCount" class="card-count"></p>
+      <div id="cardList" class="card-list"></div>
+    </section>
+
+    <section id="tab-builder" class="tab-panel">
+      <div class="builder-header">
+        <input type="text" id="deckNameInput" placeholder="Nome do Deck (ex: Mago Negro)" value="Meu Deck Principal" />
+        <div class="builder-actions">
+          <button id="btnClearDeck" class="btn-secondary">Limpar</button>
+          <button id="btnExportDeck" class="btn-primary">Copiar Lista</button>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-pill"><strong id="statMain">0</strong><span>Main (20–30)</span></div>
+        <div class="stat-pill"><strong id="statExtra">0</strong><span>Extra (0–8)</span></div>
+        <div class="stat-pill"><strong id="statMonster">0</strong><span>Monstros</span></div>
+        <div class="stat-pill"><strong id="statSpell">0</strong><span>Magias</span></div>
+        <div class="stat-pill"><strong id="statTrap">0</strong><span>Armadilhas</span></div>
+      </div>
+
+      <div id="banlistAlert" class="banlist-alert hidden"></div>
+
+      <div class="deck-section">
+        <h2>Main Deck <small>(toque para remover 1 cópia ou segure/use o botão de lupa)</small></h2>
+        <div id="mainDeckGrid" class="deck-grid"></div>
+      </div>
+
+      <div class="deck-section">
+        <h2>Extra Deck</h2>
+        <div id="extraDeckGrid" class="deck-grid"></div>
+      </div>
+    </section>
+
+    <section id="tab-guides" class="tab-panel">
+      <div class="guide-selector-card">
+        <div class="guide-top">
+          <div>
+            <h2>Guia de Decks (Duel Links)</h2>
+            <p class="calc-desc">Escolha um guia para ver o que você já tem disponível no catálogo e o que falta para fechar o deck.</p>
+          </div>
+          <button id="btnLoadGuideToDeck" class="btn-primary">Carregar Disponíveis no Deck</button>
+        </div>
+
+        <div class="guide-pills" id="guidePills"></div>
+
+        <div class="guide-summary-grid">
+          <div class="guide-kpi">
+            <strong id="guidePercent">0%</strong>
+            <span>Pronto</span>
+          </div>
+          <div class="guide-kpi">
+            <strong id="guideOwnedCount">0/0</strong>
+            <span>Já Tenho (Disponível)</span>
+          </div>
+          <div class="guide-kpi">
+            <strong id="guideMissingCount">0</strong>
+            <span>Faltam</span>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div id="guideProgressBar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <p id="guideStrategyNote" class="guide-note"></p>
+      </div>
+
+      <div class="guide-columns">
+        <div class="deck-section">
+          <h2>Cartas que Você Já Tem (Disponíveis)</h2>
+          <div id="guideOwnedList" class="guide-checklist"></div>
+        </div>
+
+        <div class="deck-section">
+          <h2>Cartas que Faltam</h2>
+          <div id="guideMissingList" class="guide-checklist"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-calc" class="tab-panel">
+      <div class="calc-card">
+        <h2>Calculadora de Mão Inicial (Hypergeométrica)</h2>
+        <p class="calc-desc">Descubra a chance de comprar suas cartas-chave no primeiro turno (4 cartas indo primeiro, 5 indo segundo).</p>
+
+        <div class="calc-form">
+          <label>
+            Tamanho do Main Deck:
+            <input type="number" id="calcDeckSize" min="20" max="30" value="20" />
+          </label>
+          <label>
+            Cópias da carta no Deck:
+            <input type="number" id="calcCopies" min="1" max="3" value="3" />
+          </label>
+          <label>
+            Cartas compradas (mão inicial):
+            <select id="calcDrawCount">
+              <option value="4">4 cartas (1º turno)</option>
+              <option value="5">5 cartas (2º turno)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="calc-result">
+          <span class="result-label">Chance de abrir com pelo menos 1 cópia:</span>
+          <strong id="calcProbability">50.88%</strong>
+        </div>
+      </div>
+
+      <div class="calc-card">
+        <div class="hand-header">
+          <h2>Simulador de Mão Teste</h2>
+          <div class="hand-buttons">
+            <button id="btnDraw4" class="btn-primary">Comprar 4</button>
+            <button id="btnDraw5" class="btn-secondary">Comprar 5</button>
+          </div>
+        </div>
+        <p id="handInfo" class="calc-desc">Monte seu Main Deck na aba "Meu Deck" para testar mãos reais!</p>
+        <div id="testHandGrid" class="deck-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="cardModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn" aria-label="Fechar">&times;</button>
+      <div class="modal-body">
+        <img id="modalImage" src="" alt="" />
+        <div class="modal-info">
+          <h2 id="modalTitle"></h2>
+          <p id="modalEnName" class="en-name"></p>
+          <div class="badges">
+            <span id="modalCore" class="badge"></span>
+            <span id="modalType" class="badge"></span>
+            <span id="modalBan" class="badge ban-badge"></span>
+          </div>
+          <p id="modalDeck" class="deck-label"></p>
+          <p id="modalStats" class="stats"></p>
+          <div class="effect-box">
+            <h3>Efeito / Descrição</h3>
+            <p id="modalEffect"></p>
+          </div>
+          <button id="modalAddBtn" class="btn-primary full-width">+ Adicionar ao Deck</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
