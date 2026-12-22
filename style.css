@@ -845,21 +845,21 @@ button {
   cursor: not-allowed;
 }
 
-/* === Soft Light Theme (Default) & Dark Theme Toggle === */
+/* === Warm Beige / Caramel Light Theme (Default) & Dark Theme Toggle === */
 :root,
 html[data-theme="light"] {
-  --bg: #eae6de;
-  --surface: #f3f0e9;
-  --surface-2: #e2ddd2;
-  --border: #cfc8ba;
-  --text: #1f242d;
-  --muted: #5a616d;
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --success: #15803d;
-  --danger: #b91c1c;
-  --warning: #b45309;
-  --shadow: 0 4px 16px rgba(31, 36, 45, 0.08);
+  --bg: #d9c8ae;
+  --surface: #e4d5be;
+  --surface-2: #ccb596;
+  --border: #b59a75;
+  --text: #2a1f16;
+  --muted: #5c4938;
+  --accent: #9a5b25;
+  --accent-hover: #7d4719;
+  --success: #2f6b3c;
+  --danger: #9e2a2b;
+  --warning: #9a5b13;
+  --shadow: 0 4px 14px rgba(42, 31, 22, 0.14);
 }
 
 html[data-theme="dark"] {
@@ -1058,4 +1058,116 @@ html[data-theme="dark"] .cat-badge-trap    { background: rgba(236, 72, 153, 0.22
   border-radius: 8px;
   font-size: 0.84rem;
   font-weight: 600;
+}
+
+/* Ensure zero harsh white anywhere in warm beige/caramel light theme */
+html[data-theme="light"] input,
+html[data-theme="light"] select,
+html[data-theme="light"] textarea {
+  background: #dfd0b8;
+  border-color: #b59a75;
+  color: #2a1f16;
+}
+
+html[data-theme="light"] input::placeholder {
+  color: #6f5a46;
+}
+
+html[data-theme="light"] .btn-primary {
+  background: #9a5b25;
+  color: #f4eadc;
+}
+
+html[data-theme="light"] .btn-primary:hover {
+  background: #7d4719;
+}
+
+html[data-theme="light"] .btn-secondary {
+  background: #ccb596;
+  border-color: #ad916b;
+  color: #2a1f16;
+}
+
+html[data-theme="light"] .tab-btn {
+  background: #d3bfa2;
+  color: #3d2e21;
+  border-color: #b59a75;
+}
+
+html[data-theme="light"] .tab-btn.active {
+  background: #9a5b25;
+  color: #f4eadc;
+  border-color: #7d4719;
+}
+
+html[data-theme="light"] .guide-pill {
+  background: #d3bfa2;
+  color: #2a1f16;
+  border-color: #b59a75;
+}
+
+html[data-theme="light"] .guide-pill.active {
+  background: #9a5b25;
+  color: #f4eadc;
+  border-color: #7d4719;
+}
+
+html[data-theme="light"] .guide-kpi,
+html[data-theme="light"] .stat-pill {
+  background: #d6c2a5;
+  border-color: #b59a75;
+  color: #2a1f16;
+}
+
+html[data-theme="light"] .guide-item.owned {
+  background: #cfd8c2;
+  border-color: #8fa678;
+}
+
+html[data-theme="light"] .guide-item.partial {
+  background: #e1cfa4;
+  border-color: #bfa05a;
+}
+
+html[data-theme="light"] .guide-item.missing {
+  background: #dfc3ba;
+  border-color: #b9897a;
+}
+
+html[data-theme="light"] .guide-skill-banner {
+  background: #d7c3a3;
+  border-color: #a8875b;
+  color: #2a1f16;
+}
+
+html[data-theme="light"] .guide-skill-banner div[style*="fcd34d"] {
+  color: #7c3f0a !important;
+}
+
+html[data-theme="light"] .guide-hint {
+  color: #7d4719;
+}
+
+html[data-theme="light"] .obtain-header h3 {
+  color: #7d4719;
+}
+
+html[data-theme="light"] .obtain-tip {
+  background: #cfd8c2;
+  border-color: #8fa678;
+  color: #1f3b23;
+}
+
+html[data-theme="light"] .rarity-badge {
+  background: #e3c88d;
+  color: #5c3a00;
+  border-color: #b89143;
+}
+
+html[data-theme="light"] .switch-thumb {
+  background: #6b4423;
+}
+
+html[data-theme="dark"] .switch-thumb {
+  background: #f1f5f9;
 }
